@@ -1,0 +1,14 @@
+{
+  "selected_model": "Logistic Regression",
+  "test_metrics": {
+    "accuracy": 0.49234102398418794,
+    "precision": 0.09729487371095502,
+    "recall": 0.5050426687354539,
+    "f1": 0.1631578947368421,
+    "roc_auc": 0.49341491076982286
+  },
+  "warnings": [
+    "The selected model's time-based holdout ROC-AUC is near chance. Treat predictions as a software demonstration, not a reliable maintenance or safety estimate.",
+    "The dataset has no vehicle identifier, so performance across different vehicles cannot be evaluated."
+  ]
+}

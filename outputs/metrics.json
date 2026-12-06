@@ -1,0 +1,106 @@
+{
+  "dataset": "data/EV_Predictive_Maintenance_Dataset_15min.csv",
+  "target": "Failure_Probability",
+  "rows": 175393,
+  "feature_count": 24,
+  "features": [
+    "SoC",
+    "SoH",
+    "Battery_Voltage",
+    "Battery_Current",
+    "Battery_Temperature",
+    "Charge_Cycles",
+    "Motor_Temperature",
+    "Motor_Vibration",
+    "Motor_Torque",
+    "Motor_RPM",
+    "Power_Consumption",
+    "Brake_Pad_Wear",
+    "Brake_Pressure",
+    "Reg_Brake_Efficiency",
+    "Tire_Pressure",
+    "Tire_Temperature",
+    "Suspension_Load",
+    "Ambient_Temperature",
+    "Ambient_Humidity",
+    "Load_Weight",
+    "Driving_Speed",
+    "Distance_Traveled",
+    "Idle_Time",
+    "Route_Roughness"
+  ],
+  "excluded_columns": [
+    "Component_Health_Score",
+    "Failure_Probability",
+    "Maintenance_Type",
+    "RUL",
+    "TTF",
+    "Timestamp"
+  ],
+  "duplicates": 0,
+  "missing_values": 0,
+  "failure_rate": 0.09881808281972485,
+  "chronological_split": {
+    "train_end": "2023-07-02 21:30:00",
+    "validation_start": "2023-07-02 21:45:00",
+    "validation_end": "2024-04-01 22:45:00",
+    "test_start": "2024-04-01 23:00:00",
+    "test_end": "2025-01-01 00:00:00"
+  },
+  "selection_metric": "validation_f1",
+  "selected_model": "Logistic Regression",
+  "models": {
+    "Logistic Regression": {
+      "validation": {
+        "accuracy": 0.5122961724124824,
+        "precision": 0.10090302316450726,
+        "recall": 0.48199549887471865,
+        "f1": 0.16687228102071294,
+        "roc_auc": 0.49271626687283415
+      },
+      "test": {
+        "accuracy": 0.49234102398418794,
+        "precision": 0.09729487371095502,
+        "recall": 0.5050426687354539,
+        "f1": 0.1631578947368421,
+        "roc_auc": 0.49341491076982286
+      }
+    },
+    "Decision Tree": {
+      "validation": {
+        "accuracy": 0.6988863126686685,
+        "precision": 0.09963436928702012,
+        "recall": 0.245311327831958,
+        "f1": 0.14171180931744312,
+        "roc_auc": 0.5017072692230918
+      },
+      "test": {
+        "accuracy": 0.5687787449161884,
+        "precision": 0.10015506704369243,
+        "recall": 0.425911559348332,
+        "f1": 0.16217413780370726,
+        "roc_auc": 0.5055141332452675
+      }
+    },
+    "Random Forest": {
+      "validation": {
+        "accuracy": 0.8904557375802957,
+        "precision": 0.12758620689655173,
+        "recall": 0.01387846961740435,
+        "f1": 0.02503382949932341,
+        "roc_auc": 0.5057992546607658
+      },
+      "test": {
+        "accuracy": 0.8839940704701813,
+        "precision": 0.09137931034482759,
+        "recall": 0.020558572536850273,
+        "f1": 0.03356554781507283,
+        "roc_auc": 0.49391605072878686
+      }
+    }
+  },
+  "warnings": [
+    "The selected model's time-based holdout ROC-AUC is near chance. Treat predictions as a software demonstration, not a reliable maintenance or safety estimate.",
+    "The dataset has no vehicle identifier, so performance across different vehicles cannot be evaluated."
+  ]
+}

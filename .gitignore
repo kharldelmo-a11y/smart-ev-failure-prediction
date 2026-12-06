@@ -1,0 +1,17 @@
+.streamlit/secrets.toml
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Keep private media and large data files out of the public app repository.
+Premiun HEHE Video.mp4
+Music Of pRojeCt 1.m4a
+sample.csv.csv
+data/EV_Predictive_Maintenance_Dataset_15min.csv
+data/EV_Predictive_Maintenance_Upload.csv
+data/ev_battery_failure_dataset.csv
+data/ev_battery_failure_dataset_cleaned.csv
